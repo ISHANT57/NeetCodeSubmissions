@@ -1,13 +1,13 @@
 {
-  "totalSolved": 29,
-  "currentStreak": 4,
+  "totalSolved": 30,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-11-27",
-  "todayCount": 9,
+  "lastSyncDate": "2026-11-29",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 6,
     "medium": 21,
-    "hard": 2,
+    "hard": 3,
     "basic": 0
   },
   "syncedProblems": {
@@ -39,24 +39,18 @@
     "LeetCode_Number_of_Islands": true,
     "LeetCode_Lowest_Common_Ancestor_of_a_Binary_Tree": true,
     "LeetCode_Guess_Number_Higher_or_Lower": true,
-    "LeetCode_Reachable_Nodes_With_Restrictions": true
+    "LeetCode_Reachable_Nodes_With_Restrictions": true,
+    "LeetCode_Process_Restricted_Friend_Requests": true
   },
   "activityHistory": {
     "2026-11-16": 2,
     "2026-11-24": 4,
     "2026-11-25": 5,
     "2026-11-26": 9,
-    "2026-11-27": 9
+    "2026-11-27": 9,
+    "2026-11-29": 1
   },
   "todayProblems": [
-    "Minimum Falling Path Sum",
-    "Minimum Absolute Difference",
-    "H-Index",
-    "Merge Intervals",
-    "Longest Increasing Subsequence",
-    "Number of Islands",
-    "Lowest Common Ancestor of a Binary Tree",
-    "Guess Number Higher or Lower",
-    "Reachable Nodes With Restrictions"
+    "Process Restricted Friend Requests"
   ]
 }
