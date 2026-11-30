@@ -30,3 +30,4 @@
 | 28 | [Guess Number Higher or Lower](./LeetCode/Easy/Guess%20Number%20Higher%20or%20Lower) | [LeetCode](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | 27 Nov 2026 | 03:27 pm |
 | 29 | [Reachable Nodes With Restrictions](./LeetCode/Medium/Reachable%20Nodes%20With%20Restrictions) | [LeetCode](https://leetcode.com/problems/reachable-nodes-with-restrictions/) | Medium | 27 Nov 2026 | 03:45 pm |
 | 30 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 10:19 am |
+| 31 | [Excel Sheet Column Title](./LeetCode/Easy/Excel%20Sheet%20Column%20Title) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | 30 Nov 2026 | 10:53 am |
