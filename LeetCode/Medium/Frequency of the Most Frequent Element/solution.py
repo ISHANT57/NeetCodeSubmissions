@@ -5,31 +5,26 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
+        # dict1={}
 
+        # for i in nums:
+        #     if i in dict1:
+        #         dict1[i]+=1
+        #     else:
+        #         dict1[i]=1
+        
+        # return max(dict1)
         nums.sort()
-        
-        i=0
-        j=0
-        n=len(nums)
-        currsum=0
-        res=0
-        
-        while j<n:
-            currsum+=nums[j]
+        i=total=ans=0
 
-            
+        for j in range(len(nums)):
+            total+=nums[j]
 
-            while nums[j] * (j - i + 1) - currsum > k:
-
-                currsum-=nums[i]
-
+            while nums[j]*(j-i+1)-total>k:
+                total-=nums[i]
                 i+=1
-
             
-            res=max(res,j-i+1)
-            j+=1
+            ans=max(ans,j-i+1)
 
-        return res
-
-
+        return ans
 

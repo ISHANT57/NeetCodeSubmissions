@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/frequency-of-the-most-frequent-element/)
 
 ## Solved On
-20 Oct 2026 at 03:19 pm
+30 Nov 2026 at 07:54 pm
 
 <p>The <strong>frequency</strong> of an element is the number of times it occurs in an array.</p>
 
