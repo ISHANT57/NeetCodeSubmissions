@@ -34,3 +34,4 @@
 | 32 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 11:29 am |
 | 33 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 30 Nov 2026 | 07:46 pm |
 | 34 | [Frequency of the Most Frequent Element](./LeetCode/Medium/Frequency%20of%20the%20Most%20Frequent%20Element) | [LeetCode](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) | Medium | 30 Nov 2026 | 07:54 pm |
+| 35 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 02 Dec 2026 | 02:09 am |

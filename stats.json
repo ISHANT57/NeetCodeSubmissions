@@ -1,12 +1,12 @@
 {
-  "totalSolved": 34,
-  "currentStreak": 2,
+  "totalSolved": 35,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-11-30",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-02",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 8,
-    "medium": 23,
+    "medium": 24,
     "hard": 3,
     "basic": 0
   },
@@ -44,7 +44,8 @@
     "LeetCode_Excel_Sheet_Column_Title": true,
     "LeetCode_Apply_Discount_Every_n_Orders": true,
     "LeetCode_Palindrome_Number": true,
-    "LeetCode_Frequency_of_the_Most_Frequent_Element": true
+    "LeetCode_Frequency_of_the_Most_Frequent_Element": true,
+    "LeetCode_Ugly_Number_III": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -53,12 +54,10 @@
     "2026-11-26": 9,
     "2026-11-27": 9,
     "2026-11-29": 1,
-    "2026-11-30": 4
+    "2026-11-30": 4,
+    "2026-12-02": 1
   },
   "todayProblems": [
-    "Excel Sheet Column Title",
-    "Apply Discount Every n Orders",
-    "Palindrome Number",
-    "Frequency of the Most Frequent Element"
+    "Ugly Number III"
   ]
 }
