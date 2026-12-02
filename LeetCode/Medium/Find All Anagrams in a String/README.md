@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/find-all-anagrams-in-a-string/)
 
 ## Solved On
-20 Oct 2026 at 02:49 pm
+02 Dec 2026 at 10:18 pm
 
 <p>Given two strings <code>s</code> and <code>p</code>, return an array of all the start indices of <code>p</code>&#39;s <span data-keyword="anagram">anagrams</span> in <code>s</code>. You may return the answer in <strong>any order</strong>.</p>
 
