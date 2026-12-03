@@ -47,3 +47,4 @@
 | 45 | [Roman to Integer](./LeetCode/Easy/Roman%20to%20Integer) | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | Easy | 03 Dec 2026 | 01:58 pm |
 | 46 | [Course Schedule II](./LeetCode/Medium/Course%20Schedule%20II) | [LeetCode](https://leetcode.com/problems/course-schedule-ii/) | Medium | 03 Dec 2026 | 03:11 pm |
 | 47 | [Course Schedule](./LeetCode/Medium/Course%20Schedule) | [LeetCode](https://leetcode.com/problems/course-schedule/) | Medium | 03 Dec 2026 | 03:12 pm |
+| 48 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 11:48 pm |
