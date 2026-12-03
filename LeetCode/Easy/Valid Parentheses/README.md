@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/valid-parentheses/)
 
 ## Solved On
-09 Nov 2026 at 09:27 pm
+03 Dec 2026 at 11:59 am
 
 <p>Given a string <code>s</code> containing just the characters <code>&#39;(&#39;</code>, <code>&#39;)&#39;</code>, <code>&#39;{&#39;</code>, <code>&#39;}&#39;</code>, <code>&#39;[&#39;</code> and <code>&#39;]&#39;</code>, determine if the input string is valid.</p>
 
