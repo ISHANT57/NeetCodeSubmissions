@@ -1,12 +1,12 @@
 {
-  "totalSolved": 42,
+  "totalSolved": 43,
   "currentStreak": 2,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 11,
-    "medium": 28,
+    "medium": 29,
     "hard": 3,
     "basic": 0
   },
@@ -52,7 +52,8 @@
     "LeetCode_Isomorphic_Strings": true,
     "LeetCode_Valid_Parentheses": true,
     "LeetCode_Maximum_Nesting_Depth_of_the_Parentheses": true,
-    "LeetCode_Minimum_Add_to_Make_Parentheses_Valid": true
+    "LeetCode_Minimum_Add_to_Make_Parentheses_Valid": true,
+    "LeetCode_String_to_Integer_(atoi)": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -63,11 +64,12 @@
     "2026-11-29": 1,
     "2026-11-30": 4,
     "2026-12-02": 5,
-    "2026-12-03": 3
+    "2026-12-03": 4
   },
   "todayProblems": [
     "Valid Parentheses",
     "Maximum Nesting Depth of the Parentheses",
-    "Minimum Add to Make Parentheses Valid"
+    "Minimum Add to Make Parentheses Valid",
+    "String to Integer (atoi)"
   ]
 }
