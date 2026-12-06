@@ -50,3 +50,4 @@
 | 48 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 11:48 pm |
 | 49 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 05:39 pm |
 | 50 | [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | 05 Dec 2026 | 03:47 pm |
+| 51 | [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | 06 Dec 2026 | 09:15 pm |
