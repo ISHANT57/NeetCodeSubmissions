@@ -59,3 +59,4 @@
 | 57 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 12:07 pm |
 | 58 | [Shifting Letters](./LeetCode/Medium/Shifting%20Letters) | [LeetCode](https://leetcode.com/problems/shifting-letters/) | Medium | 13 Dec 2026 | 12:15 pm |
 | 59 | [Count Fertile Pyramids in a Land](./LeetCode/Hard/Count%20Fertile%20Pyramids%20in%20a%20Land) | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | 14 Dec 2026 | 11:08 am |
+| 60 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 16 Dec 2026 | 06:57 pm |
