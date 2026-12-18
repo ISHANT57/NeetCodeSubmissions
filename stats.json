@@ -1,13 +1,13 @@
 {
-  "totalSolved": 60,
+  "totalSolved": 61,
   "currentStreak": 1,
   "maxStreak": 8,
-  "lastSyncDate": "2026-12-16",
+  "lastSyncDate": "2026-12-18",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 14,
     "medium": 39,
-    "hard": 7,
+    "hard": 8,
     "basic": 0
   },
   "syncedProblems": {
@@ -70,7 +70,8 @@
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Shifting_Letters": true,
     "LeetCode_Count_Fertile_Pyramids_in_a_Land": true,
-    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
+    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -92,9 +93,10 @@
     "2026-12-12": 1,
     "2026-12-13": 2,
     "2026-12-14": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
+    "Minimum Cost to Divide Array Into Subarrays"
   ]
 }
