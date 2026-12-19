@@ -1,11 +1,11 @@
 {
-  "totalSolved": 62,
+  "totalSolved": 63,
   "currentStreak": 2,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-19",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 15,
+    "easy": 16,
     "medium": 39,
     "hard": 8,
     "basic": 0
@@ -72,7 +72,8 @@
     "LeetCode_Count_Fertile_Pyramids_in_a_Land": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
     "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
-    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
+    "LeetCode_Check_If_Two_String_Arrays_are_Equivalent": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -96,9 +97,10 @@
     "2026-12-14": 1,
     "2026-12-16": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "todayProblems": [
-    "Check If String Is a Prefix of Array"
+    "Check If String Is a Prefix of Array",
+    "Check If Two String Arrays are Equivalent"
   ]
 }
