@@ -63,3 +63,4 @@
 | 61 | [Minimum Cost to Divide Array Into Subarrays](./LeetCode/Hard/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | 18 Dec 2026 | 10:10 am |
 | 62 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 05:46 pm |
 | 63 | [Check If Two String Arrays are Equivalent](./LeetCode/Easy/Check%20If%20Two%20String%20Arrays%20are%20Equivalent) | [LeetCode](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | Easy | 19 Dec 2026 | 05:56 pm |
+| 64 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 01:57 pm |
