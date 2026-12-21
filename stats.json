@@ -1,12 +1,12 @@
 {
-  "totalSolved": 66,
+  "totalSolved": 67,
   "currentStreak": 4,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 17,
-    "medium": 40,
+    "medium": 41,
     "hard": 9,
     "basic": 0
   },
@@ -76,7 +76,8 @@
     "LeetCode_Check_If_Two_String_Arrays_are_Equivalent": true,
     "LeetCode_Sum_of_Subarray_Ranges": true,
     "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true,
-    "LeetCode_Climbing_Stairs": true
+    "LeetCode_Climbing_Stairs": true,
+    "LeetCode_House_Robber_II": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -102,10 +103,11 @@
     "2026-12-18": 1,
     "2026-12-19": 2,
     "2026-12-20": 1,
-    "2026-12-21": 2
+    "2026-12-21": 3
   },
   "todayProblems": [
     "Check if an Original String Exists Given Two Encoded Strings",
-    "Climbing Stairs"
+    "Climbing Stairs",
+    "House Robber II"
   ]
 }
