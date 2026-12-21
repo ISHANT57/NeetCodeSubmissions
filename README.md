@@ -67,3 +67,4 @@
 | 65 | [Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Hard/Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings) | [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | 21 Dec 2026 | 08:10 am |
 | 66 | [Climbing Stairs](./LeetCode/Easy/Climbing%20Stairs) | [LeetCode](https://leetcode.com/problems/climbing-stairs/) | Easy | 21 Dec 2026 | 08:16 am |
 | 67 | [House Robber II](./LeetCode/Medium/House%20Robber%20II) | [LeetCode](https://leetcode.com/problems/house-robber-ii/) | Medium | 21 Dec 2026 | 08:23 am |
+| 68 | [Word Search](./LeetCode/Medium/Word%20Search) | [LeetCode](https://leetcode.com/problems/word-search/) | Medium | 21 Dec 2026 | 11:38 am |
