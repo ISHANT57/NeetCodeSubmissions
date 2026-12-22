@@ -1,12 +1,12 @@
 {
-  "totalSolved": 69,
+  "totalSolved": 70,
   "currentStreak": 5,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 18,
-    "medium": 42,
+    "medium": 43,
     "hard": 9,
     "basic": 0
   },
@@ -79,7 +79,8 @@
     "LeetCode_Climbing_Stairs": true,
     "LeetCode_House_Robber_II": true,
     "LeetCode_Word_Search": true,
-    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true
+    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
+    "LeetCode_House_Robber": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -106,9 +107,10 @@
     "2026-12-19": 2,
     "2026-12-20": 1,
     "2026-12-21": 4,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "todayProblems": [
-    "Minimum Deletions for At Most K Distinct Characters"
+    "Minimum Deletions for At Most K Distinct Characters",
+    "House Robber"
   ]
 }
