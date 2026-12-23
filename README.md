@@ -73,3 +73,4 @@
 | 71 | [Fibonacci Number](./LeetCode/Easy/Fibonacci%20Number) | [LeetCode](https://leetcode.com/problems/fibonacci-number/) | Easy | 22 Dec 2026 | 05:58 pm |
 | 72 | [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 23 Dec 2026 | 08:29 am |
 | 73 | [Unique Paths](./LeetCode/Medium/Unique%20Paths) | [LeetCode](https://leetcode.com/problems/unique-paths/) | Medium | 23 Dec 2026 | 08:45 am |
+| 74 | [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | 23 Dec 2026 | 11:16 am |
