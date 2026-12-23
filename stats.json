@@ -1,12 +1,12 @@
 {
-  "totalSolved": 77,
+  "totalSolved": 78,
   "currentStreak": 6,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-23",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 19,
-    "medium": 48,
+    "medium": 49,
     "hard": 10,
     "basic": 0
   },
@@ -87,7 +87,8 @@
     "LeetCode_Longest_Consecutive_Sequence": true,
     "LeetCode_Subsets_II": true,
     "LeetCode_Combinations": true,
-    "LeetCode_Combination_Sum": true
+    "LeetCode_Combination_Sum": true,
+    "LeetCode_Combination_Sum_II": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -115,7 +116,7 @@
     "2026-12-20": 1,
     "2026-12-21": 4,
     "2026-12-22": 3,
-    "2026-12-23": 6
+    "2026-12-23": 7
   },
   "todayProblems": [
     "Total Appeal of A String",
@@ -123,6 +124,7 @@
     "Longest Consecutive Sequence",
     "Subsets II",
     "Combinations",
-    "Combination Sum"
+    "Combination Sum",
+    "Combination Sum II"
   ]
 }
