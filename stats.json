@@ -1,12 +1,12 @@
 {
-  "totalSolved": 80,
+  "totalSolved": 81,
   "currentStreak": 6,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-23",
-  "todayCount": 9,
+  "todayCount": 10,
   "difficultyCounts": {
     "easy": 19,
-    "medium": 51,
+    "medium": 52,
     "hard": 10,
     "basic": 0
   },
@@ -90,7 +90,8 @@
     "LeetCode_Combination_Sum": true,
     "LeetCode_Combination_Sum_II": true,
     "LeetCode_Permutations": true,
-    "LeetCode_Permutations_II": true
+    "LeetCode_Permutations_II": true,
+    "LeetCode_Letter_Combinations_of_a_Phone_Number": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -118,7 +119,7 @@
     "2026-12-20": 1,
     "2026-12-21": 4,
     "2026-12-22": 3,
-    "2026-12-23": 9
+    "2026-12-23": 10
   },
   "todayProblems": [
     "Total Appeal of A String",
@@ -129,6 +130,7 @@
     "Combination Sum",
     "Combination Sum II",
     "Permutations",
-    "Permutations II"
+    "Permutations II",
+    "Letter Combinations of a Phone Number"
   ]
 }
