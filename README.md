@@ -78,3 +78,4 @@
 | 76 | [Combinations](./LeetCode/Medium/Combinations) | [LeetCode](https://leetcode.com/problems/combinations/) | Medium | 23 Dec 2026 | 12:17 pm |
 | 77 | [Combination Sum](./LeetCode/Medium/Combination%20Sum) | [LeetCode](https://leetcode.com/problems/combination-sum/) | Medium | 23 Dec 2026 | 12:31 pm |
 | 78 | [Combination Sum II](./LeetCode/Medium/Combination%20Sum%20II) | [LeetCode](https://leetcode.com/problems/combination-sum-ii/) | Medium | 23 Dec 2026 | 12:36 pm |
+| 79 | [Permutations](./LeetCode/Medium/Permutations) | [LeetCode](https://leetcode.com/problems/permutations/) | Medium | 23 Dec 2026 | 05:54 pm |
