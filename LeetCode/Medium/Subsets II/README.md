@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/subsets-ii/)
 
 ## Solved On
-03 Oct 2026 at 10:11 pm
+23 Dec 2026 at 12:07 pm
 
 <p>Given an integer array <code>nums</code> that may contain duplicates, return <em>all possible</em> <span data-keyword="subset"><em>subsets</em></span><em> (the power set)</em>.</p>
 
