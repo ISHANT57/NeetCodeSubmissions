@@ -1,13 +1,13 @@
 {
-  "totalSolved": 83,
+  "totalSolved": 84,
   "currentStreak": 7,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-24",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 19,
     "medium": 54,
-    "hard": 10,
+    "hard": 11,
     "basic": 0
   },
   "syncedProblems": {
@@ -93,7 +93,8 @@
     "LeetCode_Permutations_II": true,
     "LeetCode_Letter_Combinations_of_a_Phone_Number": true,
     "LeetCode_Bulb_Switcher": true,
-    "GeeksForGeeks_Rat_in_Maze": true
+    "GeeksForGeeks_Rat_in_Maze": true,
+    "LeetCode_N-Queens": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -122,10 +123,11 @@
     "2026-12-21": 4,
     "2026-12-22": 3,
     "2026-12-23": 10,
-    "2026-12-24": 2
+    "2026-12-24": 3
   },
   "todayProblems": [
     "Bulb Switcher",
-    "Rat in Maze"
+    "Rat in Maze",
+    "N-Queens"
   ]
 }
