@@ -84,3 +84,4 @@
 | 82 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 11:03 am |
 | 83 | [Rat in Maze](./GeeksForGeeks/Medium/Rat%20in%20Maze) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1) | Medium | 24 Dec 2026 | 12:07 pm |
 | 84 | [N-Queens](./LeetCode/Hard/N-Queens) | [LeetCode](https://leetcode.com/problems/n-queens/) | Hard | 24 Dec 2026 | 12:40 pm |
+| 85 | [Sudoku Solver](./LeetCode/Hard/Sudoku%20Solver) | [LeetCode](https://leetcode.com/problems/sudoku-solver/) | Hard | 24 Dec 2026 | 06:42 pm |
