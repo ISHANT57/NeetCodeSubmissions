@@ -82,3 +82,4 @@
 | 80 | [Permutations II](./LeetCode/Medium/Permutations%20II) | [LeetCode](https://leetcode.com/problems/permutations-ii/) | Medium | 23 Dec 2026 | 05:57 pm |
 | 81 | [Letter Combinations of a Phone Number](./LeetCode/Medium/Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | 23 Dec 2026 | 07:18 pm |
 | 82 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 11:03 am |
+| 83 | [Rat in Maze](./GeeksForGeeks/Medium/Rat%20in%20Maze) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1) | Medium | 24 Dec 2026 | 12:07 pm |
