@@ -88,3 +88,4 @@
 | 86 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 10:14 am |
 | 87 | [Online Stock Span](./LeetCode/Medium/Online%20Stock%20Span) | [LeetCode](https://leetcode.com/problems/online-stock-span/) | Medium | 25 Dec 2026 | 11:13 am |
 | 88 | [Remove All Adjacent Duplicates In String](./LeetCode/Easy/Remove%20All%20Adjacent%20Duplicates%20In%20String) | [LeetCode](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | 25 Dec 2026 | 11:55 am |
+| 89 | [Daily Temperatures](./LeetCode/Medium/Daily%20Temperatures) | [LeetCode](https://leetcode.com/problems/daily-temperatures/) | Medium | 25 Dec 2026 | 12:27 pm |

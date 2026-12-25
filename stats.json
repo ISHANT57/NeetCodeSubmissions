@@ -1,12 +1,12 @@
 {
-  "totalSolved": 88,
+  "totalSolved": 89,
   "currentStreak": 8,
   "maxStreak": 8,
   "lastSyncDate": "2026-12-25",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 56,
+    "medium": 57,
     "hard": 12,
     "basic": 0
   },
@@ -98,7 +98,8 @@
     "LeetCode_Sudoku_Solver": true,
     "LeetCode_Bulb_Switcher_II": true,
     "LeetCode_Online_Stock_Span": true,
-    "LeetCode_Remove_All_Adjacent_Duplicates_In_String": true
+    "LeetCode_Remove_All_Adjacent_Duplicates_In_String": true,
+    "LeetCode_Daily_Temperatures": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -128,11 +129,12 @@
     "2026-12-22": 3,
     "2026-12-23": 10,
     "2026-12-24": 4,
-    "2026-12-25": 3
+    "2026-12-25": 4
   },
   "todayProblems": [
     "Bulb Switcher II",
     "Online Stock Span",
-    "Remove All Adjacent Duplicates In String"
+    "Remove All Adjacent Duplicates In String",
+    "Daily Temperatures"
   ]
 }
