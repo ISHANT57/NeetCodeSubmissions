@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)
 
 ## Solved On
-09 Nov 2026 at 04:16 pm
+25 Dec 2026 at 11:55 am
 
 <p>You are given a string <code>s</code> consisting of lowercase English letters. A <strong>duplicate removal</strong> consists of choosing two <strong>adjacent</strong> and <strong>equal</strong> letters and removing them.</p>
 

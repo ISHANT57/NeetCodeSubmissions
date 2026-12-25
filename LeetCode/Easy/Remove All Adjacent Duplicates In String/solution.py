@@ -1,22 +1,24 @@
-class Solution(object):
-    def removeDuplicates(self, s):
-        """
-        :type s: str
-        :rtype: str
-        """
-
+class Solution:
+    def removeDuplicates(self, s: str) -> str:
         stack=[]
 
         n=len(s)
+
         res=""
 
         for i in range(n):
-            if not stack or stack[-1]!=s[i]:
+            if len(stack)==0 or stack[-1]!=s[i]:
                 stack.append(s[i])
             else:
                 stack.pop()
-        while stack:
-            res+=stack.pop()
+        
+        while(len(stack)!=0):
+            res+=stack[-1]
+            stack.pop()
+        
 
-        return "".join(res[::-1])
+        return res[::-1]
+
+
+
         
