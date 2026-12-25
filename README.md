@@ -86,3 +86,4 @@
 | 84 | [N-Queens](./LeetCode/Hard/N-Queens) | [LeetCode](https://leetcode.com/problems/n-queens/) | Hard | 24 Dec 2026 | 12:40 pm |
 | 85 | [Sudoku Solver](./LeetCode/Hard/Sudoku%20Solver) | [LeetCode](https://leetcode.com/problems/sudoku-solver/) | Hard | 24 Dec 2026 | 06:42 pm |
 | 86 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 10:14 am |
+| 87 | [Online Stock Span](./LeetCode/Medium/Online%20Stock%20Span) | [LeetCode](https://leetcode.com/problems/online-stock-span/) | Medium | 25 Dec 2026 | 11:13 am |
