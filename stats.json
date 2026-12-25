@@ -1,12 +1,12 @@
 {
-  "totalSolved": 85,
-  "currentStreak": 7,
+  "totalSolved": 86,
+  "currentStreak": 8,
   "maxStreak": 8,
-  "lastSyncDate": "2026-12-24",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-25",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 19,
-    "medium": 54,
+    "medium": 55,
     "hard": 12,
     "basic": 0
   },
@@ -95,7 +95,8 @@
     "LeetCode_Bulb_Switcher": true,
     "GeeksForGeeks_Rat_in_Maze": true,
     "LeetCode_N-Queens": true,
-    "LeetCode_Sudoku_Solver": true
+    "LeetCode_Sudoku_Solver": true,
+    "LeetCode_Bulb_Switcher_II": true
   },
   "activityHistory": {
     "2026-11-16": 2,
@@ -124,12 +125,10 @@
     "2026-12-21": 4,
     "2026-12-22": 3,
     "2026-12-23": 10,
-    "2026-12-24": 4
+    "2026-12-24": 4,
+    "2026-12-25": 1
   },
   "todayProblems": [
-    "Bulb Switcher",
-    "Rat in Maze",
-    "N-Queens",
-    "Sudoku Solver"
+    "Bulb Switcher II"
   ]
 }
