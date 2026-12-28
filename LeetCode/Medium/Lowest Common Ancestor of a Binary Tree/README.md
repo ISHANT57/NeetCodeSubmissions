@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)
 
 ## Solved On
-27 Nov 2026 at 03:23 pm
+28 Dec 2026 at 07:00 pm
 
 <p>Given a binary tree, find the lowest common ancestor (LCA) of two given nodes in the tree.</p>
 
