@@ -1,25 +1,27 @@
 {
-  "totalSolved": 3,
-  "currentStreak": 2,
-  "maxStreak": 2,
-  "lastSyncDate": "2026-12-27",
+  "totalSolved": 4,
+  "currentStreak": 3,
+  "maxStreak": 3,
+  "lastSyncDate": "2026-12-28",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 2,
-    "medium": 0,
+    "medium": 1,
     "hard": 1,
     "basic": 0
   },
   "syncedProblems": {
     "LeetCode_Toggle_Light_Bulbs": true,
     "LeetCode_Find_Median_from_Data_Stream": true,
-    "LeetCode_Traffic_Signal_Color": true
+    "LeetCode_Traffic_Signal_Color": true,
+    "LeetCode_Construct_Binary_Tree_from_Preorder_and_Inorder_Traversal": true
   },
   "activityHistory": {
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
   "todayProblems": [
-    "Traffic Signal Color"
+    "Construct Binary Tree from Preorder and Inorder Traversal"
   ]
 }
