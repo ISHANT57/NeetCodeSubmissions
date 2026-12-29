@@ -1,11 +1,11 @@
 {
-  "totalSolved": 11,
+  "totalSolved": 12,
   "currentStreak": 4,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
-    "easy": 3,
+    "easy": 4,
     "medium": 6,
     "hard": 2,
     "basic": 0
@@ -21,13 +21,14 @@
     "LeetCode_Binary_Tree_Pruning": true,
     "LeetCode_Path_Sum_II": true,
     "LeetCode_Path_Sum": true,
-    "LeetCode_Count_Complete_Tree_Nodes": true
+    "LeetCode_Count_Complete_Tree_Nodes": true,
+    "LeetCode_Same_Tree": true
   },
   "activityHistory": {
     "2026-12-26": 2,
     "2026-12-27": 1,
     "2026-12-28": 2,
-    "2026-12-29": 6
+    "2026-12-29": 7
   },
   "todayProblems": [
     "Maximum Profit from Valid Topological Order in DAG",
@@ -35,6 +36,7 @@
     "Binary Tree Pruning",
     "Path Sum II",
     "Path Sum",
-    "Count Complete Tree Nodes"
+    "Count Complete Tree Nodes",
+    "Same Tree"
   ]
 }
