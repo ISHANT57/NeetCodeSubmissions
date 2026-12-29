@@ -94,3 +94,4 @@
 | 92 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 08:07 am |
 | 93 | [Construct Binary Tree from Preorder and Inorder Traversal](./LeetCode/Medium/Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal) | [LeetCode](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | 28 Dec 2026 | 06:39 pm |
 | 94 | [Maximum Profit from Valid Topological Order in DAG](./LeetCode/Hard/Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | 29 Dec 2026 | 08:56 am |
+| 95 | [Delete Nodes And Return Forest](./LeetCode/Medium/Delete%20Nodes%20And%20Return%20Forest) | [LeetCode](https://leetcode.com/problems/delete-nodes-and-return-forest/) | Medium | 29 Dec 2026 | 03:15 pm |

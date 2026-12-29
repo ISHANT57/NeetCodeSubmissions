@@ -1,12 +1,12 @@
 {
-  "totalSolved": 6,
+  "totalSolved": 7,
   "currentStreak": 4,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 2,
-    "medium": 2,
+    "medium": 3,
     "hard": 2,
     "basic": 0
   },
@@ -16,15 +16,17 @@
     "LeetCode_Traffic_Signal_Color": true,
     "LeetCode_Construct_Binary_Tree_from_Preorder_and_Inorder_Traversal": true,
     "LeetCode_Lowest_Common_Ancestor_of_a_Binary_Tree": true,
-    "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true
+    "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true,
+    "LeetCode_Delete_Nodes_And_Return_Forest": true
   },
   "activityHistory": {
     "2026-12-26": 2,
     "2026-12-27": 1,
     "2026-12-28": 2,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "todayProblems": [
-    "Maximum Profit from Valid Topological Order in DAG"
+    "Maximum Profit from Valid Topological Order in DAG",
+    "Delete Nodes And Return Forest"
   ]
 }
