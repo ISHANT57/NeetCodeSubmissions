@@ -96,3 +96,4 @@
 | 94 | [Maximum Profit from Valid Topological Order in DAG](./LeetCode/Hard/Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | 29 Dec 2026 | 08:56 am |
 | 95 | [Delete Nodes And Return Forest](./LeetCode/Medium/Delete%20Nodes%20And%20Return%20Forest) | [LeetCode](https://leetcode.com/problems/delete-nodes-and-return-forest/) | Medium | 29 Dec 2026 | 03:15 pm |
 | 96 | [Binary Tree Pruning](./LeetCode/Medium/Binary%20Tree%20Pruning) | [LeetCode](https://leetcode.com/problems/binary-tree-pruning/) | Medium | 29 Dec 2026 | 04:16 pm |
+| 97 | [Path Sum II](./LeetCode/Medium/Path%20Sum%20II) | [LeetCode](https://leetcode.com/problems/path-sum-ii/) | Medium | 29 Dec 2026 | 04:31 pm |
