@@ -98,3 +98,4 @@
 | 96 | [Binary Tree Pruning](./LeetCode/Medium/Binary%20Tree%20Pruning) | [LeetCode](https://leetcode.com/problems/binary-tree-pruning/) | Medium | 29 Dec 2026 | 04:16 pm |
 | 97 | [Path Sum II](./LeetCode/Medium/Path%20Sum%20II) | [LeetCode](https://leetcode.com/problems/path-sum-ii/) | Medium | 29 Dec 2026 | 04:31 pm |
 | 98 | [Path Sum](./LeetCode/Easy/Path%20Sum) | [LeetCode](https://leetcode.com/problems/path-sum/) | Easy | 29 Dec 2026 | 04:43 pm |
+| 99 | [Count Complete Tree Nodes](./LeetCode/Medium/Count%20Complete%20Tree%20Nodes) | [LeetCode](https://leetcode.com/problems/count-complete-tree-nodes/) | Medium | 29 Dec 2026 | 09:33 pm |
