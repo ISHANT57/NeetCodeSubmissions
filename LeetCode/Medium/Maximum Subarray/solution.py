@@ -1,22 +1,10 @@
-class Solution(object):
-    def maxSubArray(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
+class Solution:
+    def maxSubArray(self, nums: list[int]) -> int:
+        curr=0
+        maxi=-float("inf")
 
-        currsum=0
-        maxsum=nums[0]
-
-        for i in range(len(nums)):
-            currsum+=nums[i]
-            if currsum>maxsum:
-                maxsum=currsum
-            
-            if currsum<0:
-                currsum=0
-        
-        return maxsum
-            
-
+        for num in nums:
+            curr=max(num,curr+num)
+            maxi=max(curr,maxi)
+        return maxi
         

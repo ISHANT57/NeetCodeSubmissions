@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/maximum-subarray/)
 
 ## Solved On
-10 Oct 2026 at 06:42 pm
+01 Jan 2027 at 07:58 am
 
 <p>Given an integer array <code>nums</code>, find the <span data-keyword="subarray-nonempty">subarray</span> with the largest sum, and return <em>its sum</em>.</p>
 
