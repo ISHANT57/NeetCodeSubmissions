@@ -1,12 +1,12 @@
 {
-  "totalSolved": 17,
+  "totalSolved": 18,
   "currentStreak": 7,
   "maxStreak": 7,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 9,
-    "medium": 6,
+    "medium": 7,
     "hard": 2,
     "basic": 0
   },
@@ -27,7 +27,8 @@
     "LeetCode_Kth_Distinct_String_in_an_Array": true,
     "LeetCode_Find_Center_of_Star_Graph": true,
     "LeetCode_First_Bad_Version": true,
-    "LeetCode_Majority_Element": true
+    "LeetCode_Majority_Element": true,
+    "LeetCode_Majority_Element_II": true
   },
   "activityHistory": {
     "2026-12-26": 2,
@@ -36,10 +37,11 @@
     "2026-12-29": 8,
     "2026-12-30": 1,
     "2026-12-31": 1,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "todayProblems": [
     "First Bad Version",
-    "Majority Element"
+    "Majority Element",
+    "Majority Element II"
   ]
 }
