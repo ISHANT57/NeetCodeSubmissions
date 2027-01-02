@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/sort-colors/)
 
 ## Solved On
-18 Oct 2026 at 03:31 pm
+02 Jan 2027 at 11:44 am
 
 <p>You are given an array <code>nums</code> with <code>n</code> objects colored red, white, or blue, sort them <strong><a href="https://en.wikipedia.org/wiki/In-place_algorithm" target="_blank">in-place</a> </strong>so that objects of the same color are adjacent, with the colors in the order red, white, and blue.</p>
 
