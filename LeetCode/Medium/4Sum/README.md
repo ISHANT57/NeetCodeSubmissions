@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/4sum/)
 
 ## Solved On
-18 Oct 2026 at 09:43 am
+02 Jan 2027 at 11:56 am
 
 <p>Given an array <code>nums</code> of <code>n</code> integers, return <em>an array of all the <strong>unique</strong> quadruplets</em> <code>[nums[a], nums[b], nums[c], nums[d]]</code> such that:</p>
 
