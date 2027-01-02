@@ -1,12 +1,12 @@
 {
-  "totalSolved": 21,
+  "totalSolved": 22,
   "currentStreak": 8,
   "maxStreak": 8,
   "lastSyncDate": "2027-01-02",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 9,
-    "medium": 10,
+    "medium": 11,
     "hard": 2,
     "basic": 0
   },
@@ -31,7 +31,8 @@
     "LeetCode_Majority_Element_II": true,
     "LeetCode_Maximum_Subarray": true,
     "LeetCode_Maximum_Product_Subarray": true,
-    "LeetCode_Sort_Colors": true
+    "LeetCode_Sort_Colors": true,
+    "LeetCode_3Sum": true
   },
   "activityHistory": {
     "2026-12-26": 2,
@@ -41,9 +42,10 @@
     "2026-12-30": 1,
     "2026-12-31": 1,
     "2027-01-01": 5,
-    "2027-01-02": 1
+    "2027-01-02": 2
   },
   "todayProblems": [
-    "Sort Colors"
+    "Sort Colors",
+    "3Sum"
   ]
 }

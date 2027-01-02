@@ -1,37 +1,38 @@
-class Solution(object):
-    def threeSum(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: List[List[int]]
-        """
+class Solution:
+    def threeSum(self, nums: list[int]) -> list[list[int]]:
         nums.sort()
-        
-        ans=[]
+        low=0
 
-        for i in range(len(nums)-2):
+        res=[]
+
+        n=len(nums)
+
+        for i in range(n-2):
             if i>0 and nums[i]==nums[i-1]:
                 continue
-            if nums[i]>0:
-                break
-            left=i+1
-            right=len(nums)-1
+            
+            low=i+1
+            high=n-1
 
-            while left<right:
-                total=nums[i]+nums[left]+nums[right]
+            while low<high:
+                total=nums[i]+nums[low]+nums[high]
 
-                if total==0:
-                    ans.append([nums[i], nums[left],nums[right]])
-                    left+=1
-                    right-=1
-
-                    while left<right and nums[left]==nums[left-1]:
-                        left+=1
-                    while left<right and nums[right]==nums[right+1]:
-                        right-=1
-
-                elif total<0:
-                    left+=1
+                if total<0:
+                    low+=1
+                
+                elif total>0:
+                    high-=1
                 
                 else:
-                    right-=1
-        return ans
+                    res.append([nums[i],nums[low],nums[high]])
+                    low+=1
+                    high-=1
+
+                    while low<high and nums[low]==nums[low-1]:
+                        low+=1
+                    
+                    while low<high and nums[high]==nums[high+1]:
+                        high-=1
+        return res
+            
+        

@@ -8,7 +8,7 @@
 [View Problem](https://leetcode.com/problems/3sum/)
 
 ## Solved On
-18 Oct 2026 at 08:53 am
+02 Jan 2027 at 11:51 am
 
 <p>Given an integer array nums, return all the triplets <code>[nums[i], nums[j], nums[k]]</code> such that <code>i != j</code>, <code>i != k</code>, and <code>j != k</code>, and <code>nums[i] + nums[j] + nums[k] == 0</code>.</p>
 
