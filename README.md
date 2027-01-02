@@ -112,3 +112,4 @@
 | 110 | [3Sum](./LeetCode/Medium/3Sum) | [LeetCode](https://leetcode.com/problems/3sum/) | Medium | 02 Jan 2027 | 11:51 am |
 | 111 | [4Sum](./LeetCode/Medium/4Sum) | [LeetCode](https://leetcode.com/problems/4sum/) | Medium | 02 Jan 2027 | 11:56 am |
 | 112 | [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | 02 Jan 2027 | 01:22 pm |
+| 113 | [Count Number of Nice Subarrays](./LeetCode/Medium/Count%20Number%20of%20Nice%20Subarrays) | [LeetCode](https://leetcode.com/problems/count-number-of-nice-subarrays/) | Medium | 02 Jan 2027 | 01:43 pm |
